@@ -1,0 +1,16 @@
+[package]
+name = "gigaam"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ort = { version = "2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "rocm", "api-22"] }
+rustfft = "6.4.1"
+sentencepiece = "0.14.0"
